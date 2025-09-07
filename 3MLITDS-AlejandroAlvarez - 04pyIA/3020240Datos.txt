@@ -1,0 +1,21 @@
+Nombres: alex
+Apellidos: alvarez
+Edad: 18 anos
+Estatura: 177
+Telefono: 7846
+Genero: Masculino
+----------------------------------------
+Nombres: norberto
+Apellidos: lopez
+Edad: 56 anos
+Estatura: 1.78
+Telefono: 461
+Genero: Masculino
+----------------------------------------
+Nombres: alex
+Apellidos: alvarez
+Edad: 18 anos
+Estatura: 178
+Telefono: 687413982
+Genero: Masculino
+----------------------------------------
